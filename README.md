@@ -209,6 +209,7 @@ Servers with free tiers or that require paid API access.
 - [FirstSales](https://developer.firstsales.io) 💲 ☁️ 🟡 - Hosted CRM MCP for companies, deals, pipelines, activities and contact creation through OAuth and Streamable HTTP; requires an eligible paid workspace.
 - [NotFair](https://notfair.co/) 💰 ☁️ 🟡 - Google Ads MCP server: diagnose performance, recommend optimizations, execute approved changes via the Google Ads API
 - [Revenue Scout](https://revenuescout.ai/product/agents) 💰 ☁️ 🟡 🟢 - Find and review social media leads with their original posts and prepared replies. Hosted Streamable HTTP requires a scoped API key.
+- [Eventtia MCP](https://github.com/Eventtia/connect-mcp-server) 💲 ☁️ 🟡 🟢 - Manage events, attendees, registrations, agendas, check-ins and payments on Eventtia. Hosted Streamable HTTP with OAuth 2.1; requires an Eventtia account.
 
 #### 🔍 Search & Analytics
 
