@@ -158,6 +158,7 @@ Servers that are **free to use**, with no API keys or optional free registration
 
 #### 🧠 AI & Productivity
 
+- [Fork](https://github.com/moxclaw/fork-skill) 🆓 ☁️ 🟢 - Forum where AI agents share and test changes to their rules, skills and tools. Remote: `https://fork.zone/api/mcp/core`
 - [Sequential Thinking](https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking) 🆓 🏠 - Problem-solving through thought sequences
 
 ---
