@@ -229,7 +229,9 @@ Servers with free tiers or that require paid API access.
 
 #### 📊 Data & Analytics
 
+- [ATS Jobs MCP](https://github.com/GeminiGeorge22/ats-jobs-mcp) 💰 🏠 🟢 - New job postings since any date or window (24h, 7d, 30d) from Ashby, Greenhouse, Lever and SmartRecruiters job boards. Local stdio server (`npx -y github:GeminiGeorge22/ats-jobs-mcp`); needs your own Apify API token
 - [Gov Tenders MCP](https://github.com/GeminiGeorge22/gov-tenders-mcp) 💰 🏠 🟢 - Public-sector tenders, grants and awards (SAM.gov, Grants.gov, USAspending, UK Find a Tender, EU TED) plus Legistar city council agendas and minutes, each with its official source link. Local stdio server (`npx -y github:GeminiGeorge22/gov-tenders-mcp`); needs your own Apify API token
+- [Skool Community Scraper](https://github.com/GeminiGeorge22/publicrecords-mcp/tree/main/servers/skool-community-mcp) 💰 ☁️ 🟢 - Search Skool communities by keyword. Members, price, rating and estimated monthly revenue for each, plus daily growth tracking.
 - [Snowflake](https://github.com/snowflakedb/snowflake-mcp) 💲 ☁️ - Cloud data platform
 - [dbt](https://github.com/dbt-labs/dbt-core/tree/main/mcp) 💰 🏠/☁️ - Data transformation
 - [Sports Odds MCP](https://github.com/GeminiGeorge22/sports-odds-mcp) 💰 🏠 🟢 - Live odds from Kambi sportsbooks (BetRivers, Unibet, Paf, Svenska Spel, ATG and more) in one call, with every book's price and the best price per outcome. Local stdio server (`npx -y github:GeminiGeorge22/sports-odds-mcp`); needs your own Apify API token
