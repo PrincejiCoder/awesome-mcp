@@ -244,6 +244,7 @@ Servers with free tiers or that require paid API access.
 #### 🌐 Web Services
 
 - [Airtable](https://github.com/Airtable/airtable-mcp) 💰 ☁️ 🟡 - Cloud database platform
+- [A2A Paid Gateway](https://a2a.intelliliving.kr) 💰 ☁️ 🟢 - Metered MCP, A2A and HTTP gateway for web-page disclosure inspection, payment-gateway scanning and localised document rendering; 25 free trial credits, then prepaid packs
 
 #### 🟢 Security
 
