@@ -207,6 +207,7 @@ Servers with free tiers or that require paid API access.
 - [PayPal](https://github.com/paypal/paypal-mcp) 💲 ☁️ - PayPal integration
 - [Alpha Vantage](https://mcp.alphavantage.co/) 💰 ☁️ 🟢 - Financial market data
 - [FirstSales](https://developer.firstsales.io) 💲 ☁️ 🟡 - Hosted CRM MCP for companies, deals, pipelines, activities and contact creation through OAuth and Streamable HTTP; requires an eligible paid workspace.
+- [Lead Scorer MCP](https://lead-scorer.com/mcp-server) 💰 ☁️ 🟡 🟢 - Hosted OAuth MCP for monitoring B2B conversations, scheduling approved LinkedIn content, scoring prospects, preparing outreach drafts, and tracking opportunities through close.
 - [NotFair](https://notfair.co/) 💰 ☁️ 🟡 - Google Ads MCP server: diagnose performance, recommend optimizations, execute approved changes via the Google Ads API
 - [Revenue Scout](https://revenuescout.ai/product/agents) 💰 ☁️ 🟡 🟢 - Find and review social media leads with their original posts and prepared replies. Hosted Streamable HTTP requires a scoped API key.
 
