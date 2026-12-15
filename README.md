@@ -131,6 +131,7 @@ Servers that are **free to use**, with no API keys or optional free registration
 - [Wikipedia](https://github.com/modelcontextprotocol/servers/tree/main/src/fetch) 🆓 🏠 - Search and access Wikipedia articles
 - [Context Awesome](https://github.com/bh-rat/context-awesome) 🆓 ☁️ - Query 8,500+ curated awesome lists  
 - [REST Countries](https://restcountries.com) 🆓 ☁️ 🟢 - Comprehensive country data
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com/tree/main/mcp) 🆓 ☁️ 🟢 🟢 - Evidence-based multilingual medical reference (8 live web languages, 15 GitHub gateways), 2-level medical knowledge graph, and 37 clinical calculators via Remote MCP (`https://healthvietnam.com/mcp`) plus 5 SKILL.md skills.
 
 #### ☁️ Weather & Environment
 
