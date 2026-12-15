@@ -147,6 +147,7 @@ Servers that are **free to use**, with no API keys or optional free registration
 
 - [Git](https://github.com/modelcontextprotocol/servers/tree/main/src/git) 🆓 🏠 🟡 - Git repository operations
 - [GitHub](https://github.com/github/github-mcp-server) 🔑 ☁️ - GitHub repository integration
+- [AutoCat MCP](https://github.com/ij8055563-wq/Autocat-mec) 🆓 🏠 🟢 - Read-only Solana token risk data for agents: RugCheck score, mint and freeze authority, top holder, price and liquidity, with no wallet or API key.
 
 #### 🔍 Search & Data
 
