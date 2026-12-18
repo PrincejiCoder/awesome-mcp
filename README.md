@@ -209,6 +209,7 @@ Servers with free tiers or that require paid API access.
 - [FirstSales](https://developer.firstsales.io) 💲 ☁️ 🟡 - Hosted CRM MCP for companies, deals, pipelines, activities and contact creation through OAuth and Streamable HTTP; requires an eligible paid workspace.
 - [NotFair](https://notfair.co/) 💰 ☁️ 🟡 - Google Ads MCP server: diagnose performance, recommend optimizations, execute approved changes via the Google Ads API
 - [Revenue Scout](https://revenuescout.ai/product/agents) 💰 ☁️ 🟡 🟢 - Find and review social media leads with their original posts and prepared replies. Hosted Streamable HTTP requires a scoped API key.
+- [Leadsets](https://github.com/leadsets/leadsets-mcp) 💰 ☁️ 🟢 - Hosted MCP server for B2B people and company search, contact and company enrichment, email verification and company website scraping; requires a Leadsets API key, with a free plan.
 
 #### 🔍 Search & Analytics
 
