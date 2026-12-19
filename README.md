@@ -226,6 +226,7 @@ Servers with free tiers or that require paid API access.
 - [Kleap](https://github.com/kleaphq/cli) 💰 ☁️ 🟡 🟢 - No-code website builder MCP (remote `https://kleap.co/api/mcp`). Create, edit, and publish live sites from an AI agent.
 - [Midjourney](https://midjourney.com/mcp) 💲 ☁️ - AI image generation
 - [RunAPI MCP](https://github.com/runapi-ai/mcp) 💲 ☁️ - Create image, video, music/audio, text-to-speech, and other model API jobs through RunAPI.
+- [60db](https://github.com/60db-ai/mcp) 💰 ☁️ 🟡 - Text-to-speech, speech-to-text with diarization, voice cloning and agent memory for the 60db voice AI platform (remote `https://mcp.60db.ai/mcp` with OAuth, or MIT-licensed local server).
 
 #### 📊 Data & Analytics
 
