@@ -158,6 +158,7 @@ Servers that are **free to use**, with no API keys or optional free registration
 
 #### 🧠 AI & Productivity
 
+- [SealedIn](https://github.com/sealedin/sealedin.github.io/tree/main/mcp) 🆓 ☁️ 🟢 - Read-only model, price and documentation discovery for a privacy-focused AI router with no registration, uncensored models and abliterated routes; inference is separately prepaid.
 - [Sequential Thinking](https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking) 🆓 🏠 - Problem-solving through thought sequences
 
 ---
