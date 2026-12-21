@@ -150,6 +150,7 @@ Servers that are **free to use**, with no API keys or optional free registration
 
 #### 🔍 Search & Data
 
+- [B2B Influencers](https://b2binfluencer.marketing/for-agents/) 🆓 ☁️ 🟢 🟢 - Search B2B podcasts and newsletters by topic or sponsor. Remote: `https://b2binfluencer.marketing/mcp`.
 - [Fetch](https://github.com/modelcontextprotocol/servers/tree/main/src/fetch) 🆓 ☁️ 🟢 - Web content fetching
 - [Brave Search](https://github.com/modelcontextprotocol/servers/tree/main/src/brave-search) 🔑 ☁️ 🟢 - Web search
 - [Google Search](https://github.com/mixelpixx/Google-Search-MCP-Server) 🆓 ☁️ 🟢 - Google search results
