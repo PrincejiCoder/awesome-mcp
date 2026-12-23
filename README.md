@@ -198,6 +198,7 @@ Servers with free tiers or that require paid API access.
 - [PlaceCall](https://github.com/voygr-tech/placecall) 💰 ☁️ 🟡 - Places real phone calls to US businesses for bookings and quotes and returns the outcome and transcript.
 - [Poptin MCP](https://developers.poptin.com/docs/mcp) 💰 ☁️ 🟡 🟢 - Draft email campaigns, review popup and signup form performance, and build audience segments via OAuth.
 - [Slack](https://github.com/modelcontextprotocol/servers/tree/main/src/slack) 💰 ☁️ 🟡 - Slack workspace integration
+- [Sofia MCP](https://docs.sofia-post.com/en/developers/mcp) 💰 ☁️ 🟢 - Schedule social posts, reuse images and compare engagement on connected accounts (Freemium).
 
 #### 💰 Finance & Business
 
