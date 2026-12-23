@@ -208,7 +208,7 @@ Servers with free tiers or that require paid API access.
 - [Alpha Vantage](https://mcp.alphavantage.co/) 💰 ☁️ 🟢 - Financial market data
 - [FirstSales](https://developer.firstsales.io) 💲 ☁️ 🟡 - Hosted CRM MCP for companies, deals, pipelines, activities and contact creation through OAuth and Streamable HTTP; requires an eligible paid workspace.
 - [NotFair](https://notfair.co/) 💰 ☁️ 🟡 - Google Ads MCP server: diagnose performance, recommend optimizations, execute approved changes via the Google Ads API
-- - [Mooncatcher Wire](https://www.mooncatcherwire.com/agents/) 🆓 ☁️ 🟢 🟢 - Live crypto news ranked by market impact, with search, topics and a daily AI digest. Remote, no API key: `https://www.mooncatcherwire.com/mcp`
+- [Mooncatcher Wire](https://www.mooncatcherwire.com/agents/) 🆓 ☁️ 🟢 🟢 - Live crypto news ranked by market impact, with search, topics and a daily AI digest. Remote, no API key: `https://www.mooncatcherwire.com/mcp`
 - [Revenue Scout](https://revenuescout.ai/product/agents) 💰 ☁️ 🟡 🟢 - Find and review social media leads with their original posts and prepared replies. Hosted Streamable HTTP requires a scoped API key.
 
 #### 🔍 Search & Analytics
