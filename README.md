@@ -142,6 +142,7 @@ Servers that are **free to use**, with no API keys or optional free registration
 - [MCP Inspector](https://github.com/modelcontextprotocol/inspector) 🆓 🏠 - Official debugger for testing MCP servers
 - [Smithery](https://smithery.ai) 🆓 ☁️ - Discovery and installation registry for MCP servers
 - [Glama](https://glama.ai/mcp) 🆓 ☁️ - AI workspace with integrated MCP directory
+- [PlugMCP](https://github.com/plugmcp-ai/plugmcp-mcp) 🆓 ☁️ - Search MCP servers and agent skills, compare them, and get install configs for your client.
 
 ####💻 Developer Tools
 
