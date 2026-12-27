@@ -363,6 +363,7 @@ Servers for application monitoring, logging, tracing, and performance analysis.
 - [Grafana](https://github.com/grafana/mcp-grafana) 🆓 🏠/☁️ - Observability and data visualization
 - [VictoriaMetrics](https://github.com/VictoriaMetrics-Community/mcp-victoriametrics) 🆓 🏠 - Time series database
 - [Netdata](https://github.com/netdata/netdata) 🆓 🏠 🟢 - Real-time performance monitoring
+- [12happy](https://github.com/12happyhq/12happy-mcp) 💰 🏠 🟡 - Uptime monitoring: create, pause and check monitors, read uptime reports, acknowledge incidents and start maintenance windows (Freemium). A separate hosted server at `https://mcp.12hpy.com/v1` checks any website from three locations, with no account or key.
 
 ### Error Tracking
 
