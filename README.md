@@ -220,6 +220,7 @@ Servers with free tiers or that require paid API access.
 
 #### 🎨 Creative & Media
 
+- [APIMaster MCP](https://github.com/apimaster-ai/apimaster-mcp) 💲 ☁️ - Generate images and videos and retrieve jobs by task ID.
 - [Spotify](https://github.com/spotify/spotify-mcp) 💰 ☁️ - Spotify music streaming
 - [YouTube](https://github.com/youtube/youtube-mcp) 💰 ☁️ - YouTube video platform
 - [DALL-E](https://github.com/openai/dall-e-mcp) 💲 ☁️ - AI image generation
