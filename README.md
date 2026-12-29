@@ -240,6 +240,7 @@ Servers with free tiers or that require paid API access.
 
 - [Linear](https://github.com/linear/linear-mcp) 💰 ☁️ - Issue tracking
 - [Docker](https://github.com/docker/docker-mcp) 🆓 🏠 🔴 - Container management
+- [Zipline](https://zipline.fast/docs/mcp) 💰 ☁️ 🟡 🟢 - Read GitHub Actions job logs, rerun jobs and check run costs on Zipline's hosted runners.
 
 #### 🌐 Web Services
 
