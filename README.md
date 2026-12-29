@@ -193,6 +193,7 @@ Servers with free tiers or that require paid API access.
 #### 💬 Communication & Collaboration
 
 - [Basecamp](https://github.com/georgeantonopoulos/Basecamp-MCP-Server) 💰 ☁️ - Basecamp project management
+- [BulkPublish](https://www.bulkpublish.com) 💰 ☁️ 🟡 🟢 - Schedule and publish posts to 15 social networks, manage media and read post analytics through a hosted MCP server.
 - [Discord](https://github.com/discord/discord-mcp) 💰 ☁️ 🟡 - Discord server management
 - [Gmail](https://github.com/google/gmail-mcp) 💰 ☁️ 🟡 - Gmail email access
 - [PlaceCall](https://github.com/voygr-tech/placecall) 💰 ☁️ 🟡 - Places real phone calls to US businesses for bookings and quotes and returns the outcome and transcript.
