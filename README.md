@@ -363,6 +363,7 @@ Servers for application monitoring, logging, tracing, and performance analysis.
 - [Grafana](https://github.com/grafana/mcp-grafana) 🆓 🏠/☁️ - Observability and data visualization
 - [VictoriaMetrics](https://github.com/VictoriaMetrics-Community/mcp-victoriametrics) 🆓 🏠 - Time series database
 - [Netdata](https://github.com/netdata/netdata) 🆓 🏠 🟢 - Real-time performance monitoring
+- [NeoMundi Measurement MCP](https://github.com/neomundi-io/neomundi-measurement-mcp) 💰 🏠 - Measures AI responses through a local MCP client and returns the provenance of each available signal.
 
 ### Error Tracking
 
