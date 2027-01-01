@@ -206,6 +206,7 @@ Servers with free tiers or that require paid API access.
 - [Chargebee](https://github.com/chargebee/agentkit/tree/main/modelcontextprotocol) 💲 ☁️ - Subscription management
 - [PayPal](https://github.com/paypal/paypal-mcp) 💲 ☁️ - PayPal integration
 - [Alpha Vantage](https://mcp.alphavantage.co/) 💰 ☁️ 🟢 - Financial market data
+- [Coherta](https://github.com/Coherta/cursor) 💰 ☁️ 🟡 - Search public profiles for free or sign in with OAuth to review campaigns, inspect lead lists and update campaigns with paid workspace access.
 - [FirstSales](https://developer.firstsales.io) 💲 ☁️ 🟡 - Hosted CRM MCP for companies, deals, pipelines, activities and contact creation through OAuth and Streamable HTTP; requires an eligible paid workspace.
 - [NotFair](https://notfair.co/) 💰 ☁️ 🟡 - Google Ads MCP server: diagnose performance, recommend optimizations, execute approved changes via the Google Ads API
 - [Revenue Scout](https://revenuescout.ai/product/agents) 💰 ☁️ 🟡 🟢 - Find and review social media leads with their original posts and prepared replies. Hosted Streamable HTTP requires a scoped API key.
